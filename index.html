@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lingkaran — Matematika Kelas XI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="#hero">Krisna Mandala Putra</a>
+    <button class="hamburger" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#pengertian">Pengertian</a></li>
+      <li><a href="#unsur">Unsur-unsur</a></li>
+      <li><a href="#rumus">Rumus</a></li>
+      <li><a href="#contoh">Contoh Soal</a></li>
+      <li><a href="#latihan">Latihan</a></li>
+      <li><a href="#ringkasan">Ringkasan</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-inner">
+    <div class="hero">
+      <div class="hero-tag">Matematika — Kelas XI</div>
+      <h1>Memahami<br><em>Lingkaran</em><br>Secara Mendalam</h1>
+      <p class="hero-desc">
+        Panduan belajar lengkap materi lingkaran untuk kelas XI, mencakup konsep dasar, unsur-unsur, rumus, serta contoh dan latihan soal yang terstruktur.
+      </p>
+      <div class="hero-pills">
+        <span class="hero-pill"><i class="fa-solid fa-circle" style="font-size:0.65rem;margin-right:0.35rem"></i> Persamaan Lingkaran</span>
+        <span class="hero-pill"><i class="fa-solid fa-circle" style="font-size:0.65rem;margin-right:0.35rem"></i> Garis Singgung</span>
+        <span class="hero-pill"><i class="fa-solid fa-circle" style="font-size:0.65rem;margin-right:0.35rem"></i> Kedudukan Titik &amp; Garis</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- outer rings -->
+        <circle cx="110" cy="110" r="100" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+        <circle cx="110" cy="110" r="80"  stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <!-- main circle -->
+        <circle cx="110" cy="110" r="70" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-dasharray="6 4"/>
+        <!-- filled center area -->
+        <circle cx="110" cy="110" r="42" fill="rgba(29,95,168,0.35)"/>
+        <!-- diameter line -->
+        <line x1="44" y1="110" x2="176" y2="110" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+        <!-- radius line -->
+        <line x1="110" y1="110" x2="164" y2="67" stroke="#e07b39" stroke-width="2"/>
+        <!-- center point -->
+        <circle cx="110" cy="110" r="4" fill="#ffffff"/>
+        <!-- labeled points -->
+        <circle cx="44"  cy="110" r="3" fill="rgba(255,255,255,0.6)"/>
+        <circle cx="176" cy="110" r="3" fill="rgba(255,255,255,0.6)"/>
+        <circle cx="164" cy="67"  r="3" fill="#e07b39"/>
+        <!-- labels -->
+        <text x="113" y="107" fill="rgba(255,255,255,0.9)" font-size="11" font-family="serif" font-style="italic">O</text>
+        <text x="35"  y="107" fill="rgba(255,255,255,0.7)" font-size="11" font-family="serif" font-style="italic">A</text>
+        <text x="179" y="107" fill="rgba(255,255,255,0.7)" font-size="11" font-family="serif" font-style="italic">B</text>
+        <text x="168" y="63"  fill="#f0a870" font-size="11" font-family="serif" font-style="italic">P</text>
+        <!-- r label -->
+        <text x="133" y="85" fill="#f0a870" font-size="10" font-family="serif" font-style="italic">r</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PENGERTIAN -->
+<section id="pengertian">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 1</div>
+    <h2 class="section-title">Pengertian Lingkaran</h2>
+    <div class="divider"></div>
+
+    <div class="content-prose">
+      <p>Lingkaran adalah himpunan semua titik pada bidang datar yang berjarak sama terhadap suatu titik tertentu. Titik tertentu tersebut disebut sebagai <strong>pusat lingkaran</strong>, dan jarak yang sama itu disebut <strong>jari-jari</strong>.</p>
+    </div>
+
+    <div class="def-box">
+      <p>Secara formal, jika <em>O</em> adalah pusat lingkaran dan <em>r</em> adalah jari-jari, maka lingkaran adalah himpunan semua titik <em>P</em> sedemikian sehingga <em>|OP| = r</em>.</p>
+      <div class="def-notation">Notasi: {P | |OP| = r, r &gt; 0}</div>
+    </div>
+
+    <div class="info-box" style="margin-top:1.5rem">
+      <i class="fa-solid fa-circle-info ib-icon"></i>
+      <p>Dalam konteks kelas XI, materi lingkaran meliputi persamaan lingkaran pada sistem koordinat Kartesius, kedudukan titik dan garis terhadap lingkaran, serta garis singgung lingkaran. Pemahaman koordinat dan persamaan aljabar menjadi fondasi utama.</p>
+    </div>
+
+    <div class="content-prose" style="margin-top:1.5rem">
+      <p><strong>Persamaan umum lingkaran</strong> dengan pusat <em>O(a, b)</em> dan jari-jari <em>r</em> dapat ditulis dalam dua bentuk:</p>
+    </div>
+
+    <div class="formula-grid" style="margin-top:0.75rem; display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+      <div class="formula-card">
+        <div class="fc-label">Bentuk Standar (Baku)</div>
+        <div class="fc-formula">(x &minus; a)&sup2; + (y &minus; b)&sup2; = r&sup2;</div>
+        <div class="fc-desc">Pusat <em>O(a, b)</em>, jari-jari <em>r</em></div>
+      </div>
+      <div class="formula-card">
+        <div class="fc-label">Bentuk Umum</div>
+        <div class="fc-formula">x&sup2; + y&sup2; + Ax + By + C = 0</div>
+        <div class="fc-desc">Diperoleh dari bentuk standar yang dikembangkan</div>
+      </div>
+    </div>
+
+    <div class="formula-note" style="margin-top:1rem">
+      <strong>Hubungan kedua bentuk:</strong> Dari bentuk umum, pusat lingkaran adalah <em>(&minus;A/2, &minus;B/2)</em> dan jari-jari <em>r = &radic;(A&sup2;/4 + B&sup2;/4 &minus; C)</em>.
+    </div>
+  </div>
+</section>
+
+<!-- UNSUR-UNSUR -->
+<section id="unsur" style="background:var(--gray-1)">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 2</div>
+    <h2 class="section-title">Unsur-unsur Lingkaran</h2>
+    <div class="divider"></div>
+    <p class="section-lead">Berikut adalah unsur-unsur penting dalam lingkaran yang perlu dipahami sebelum mempelajari rumus-rumusnya.</p>
+
+    <div class="diagram-wrap">
+      <svg width="480" height="300" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+        <!-- main circle -->
+        <circle cx="200" cy="150" r="120" fill="#f0f6ff" stroke="#1d5fa8" stroke-width="2"/>
+        <!-- chord -->
+        <line x1="92" y1="100" x2="296" y2="190" stroke="#e07b39" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <!-- diameter -->
+        <line x1="80" y1="150" x2="320" y2="150" stroke="#107a6f" stroke-width="2"/>
+        <!-- radius -->
+        <line x1="200" y1="150" x2="255" y2="44" stroke="#1d5fa8" stroke-width="2.5"/>
+        <!-- arc highlight -->
+        <path d="M 255,44 A 120,120 0 0,1 320,150" fill="none" stroke="#a855f7" stroke-width="3.5"/>
+        <!-- apothem (perpendicular to chord) -->
+        <!-- center -->
+        <circle cx="200" cy="150" r="5" fill="#1a3d66"/>
+        <!-- points on circumference -->
+        <circle cx="80"  cy="150" r="4" fill="#107a6f"/>
+        <circle cx="320" cy="150" r="4" fill="#107a6f"/>
+        <circle cx="255" cy="44"  r="4" fill="#1d5fa8"/>
+        <circle cx="92"  cy="100" r="4" fill="#e07b39"/>
+        <circle cx="296" cy="190" r="4" fill="#e07b39"/>
+        <!-- labels left panel -->
+        <text x="330" y="30"  font-size="13" font-family="'DM Sans',sans-serif" fill="#1a1a2e" font-weight="600">Keterangan:</text>
+        <!-- jari-jari -->
+        <line x1="330" y1="50" x2="352" y2="50" stroke="#1d5fa8" stroke-width="2.5"/>
+        <text x="358" y="55" font-size="12" font-family="'DM Sans',sans-serif" fill="#1a1a2e">Jari-jari (r)</text>
+        <!-- diameter -->
+        <line x1="330" y1="75" x2="352" y2="75" stroke="#107a6f" stroke-width="2"/>
+        <text x="358" y="80" font-size="12" font-family="'DM Sans',sans-serif" fill="#1a1a2e">Diameter (d)</text>
+        <!-- tali busur -->
+        <line x1="330" y1="100" x2="352" y2="100" stroke="#e07b39" stroke-width="1.8" stroke-dasharray="5 3"/>
+        <text x="358" y="105" font-size="12" font-family="'DM Sans',sans-serif" fill="#1a1a2e">Tali Busur</text>
+        <!-- busur -->
+        <path d="M 330,120 A 15,15 0 0,1 352,120" fill="none" stroke="#a855f7" stroke-width="3"/>
+        <text x="358" y="127" font-size="12" font-family="'DM Sans',sans-serif" fill="#1a1a2e">Busur</text>
+        <!-- center label -->
+        <text x="208" y="148" font-size="12" font-family="serif" font-style="italic" fill="#1a3d66">O</text>
+        <!-- endpoint labels -->
+        <text x="64"  y="148" font-size="11" font-family="serif" font-style="italic" fill="#107a6f">A</text>
+        <text x="324" y="148" font-size="11" font-family="serif" font-style="italic" fill="#107a6f">B</text>
+        <text x="258" y="38"  font-size="11" font-family="serif" font-style="italic" fill="#1d5fa8">P</text>
+        <text x="78"  y="97"  font-size="11" font-family="serif" font-style="italic" fill="#e07b39">C</text>
+        <text x="299" y="200" font-size="11" font-family="serif" font-style="italic" fill="#e07b39">D</text>
+      </svg>
+    </div>
+
+    <div class="elements-grid">
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-circle-dot"></i></div>
+        <h4>Titik Pusat (O)</h4>
+        <p>Titik yang berjarak sama ke semua titik pada lingkaran. Dilambangkan dengan huruf O.</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-arrow-right-long"></i></div>
+        <h4>Jari-jari (r)</h4>
+        <p>Ruas garis dari titik pusat ke titik pada lingkaran. Semua jari-jari pada satu lingkaran sama panjang.</p>
+        <span class="el-formula">r = d/2</span>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-arrows-left-right"></i></div>
+        <h4>Diameter (d)</h4>
+        <p>Tali busur terpanjang yang melalui pusat lingkaran. Panjangnya dua kali jari-jari.</p>
+        <span class="el-formula">d = 2r</span>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-minus"></i></div>
+        <h4>Tali Busur</h4>
+        <p>Ruas garis yang menghubungkan dua titik pada lingkaran, tidak harus melalui pusat.</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-circle-half-stroke"></i></div>
+        <h4>Busur Lingkaran</h4>
+        <p>Bagian dari keliling lingkaran yang dibatasi oleh dua titik. Ada busur mayor (besar) dan busur minor (kecil).</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-pie-chart"></i></div>
+        <h4>Juring (Sektor)</h4>
+        <p>Daerah lingkaran yang dibatasi oleh dua jari-jari dan sebuah busur.</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h4>Tembereng</h4>
+        <p>Daerah lingkaran yang dibatasi oleh tali busur dan busur lingkaran.</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-angle-right"></i></div>
+        <h4>Sudut Pusat</h4>
+        <p>Sudut yang dibentuk oleh dua jari-jari. Besarnya sama dengan besar busur yang dihadapnya.</p>
+      </div>
+      <div class="element-card">
+        <div class="element-icon"><i class="fa-solid fa-angles-right"></i></div>
+        <h4>Sudut Keliling</h4>
+        <p>Sudut yang titik sudutnya terletak pada lingkaran. Besarnya setengah sudut pusat yang menghadap busur yang sama.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUMUS -->
+<section id="rumus">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 3</div>
+    <h2 class="section-title">Rumus-rumus Lingkaran</h2>
+    <div class="divider"></div>
+    <p class="section-lead">Kumpulan rumus penting yang digunakan dalam materi lingkaran kelas XI, dari persamaan dasar hingga garis singgung.</p>
+
+    <!-- BLOCK 1: Persamaan Lingkaran -->
+    <div class="formula-section">
+      <div class="formula-section-header">
+        <i class="fa-regular fa-circle icon"></i>
+        <h3>Persamaan Lingkaran</h3>
+      </div>
+      <div class="formula-section-body">
+        <div class="formula-grid">
+          <div class="formula-card">
+            <div class="fc-label">Pusat O(0,0)</div>
+            <div class="fc-formula">x&sup2; + y&sup2; = r&sup2;</div>
+            <div class="fc-desc">Lingkaran berpusat di titik asal</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Pusat O(a, b)</div>
+            <div class="fc-formula">(x&minus;a)&sup2; + (y&minus;b)&sup2; = r&sup2;</div>
+            <div class="fc-desc">Bentuk standar (baku)</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Bentuk Umum</div>
+            <div class="fc-formula">x&sup2;+y&sup2;+Ax+By+C=0</div>
+            <div class="fc-desc">a = &minus;A/2, b = &minus;B/2</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Jari-jari (Bentuk Umum)</div>
+            <div class="fc-formula">r = &radic;(A&sup2;/4 + B&sup2;/4 &minus; C)</div>
+            <div class="fc-desc">Syarat: A&sup2; + B&sup2; &minus; 4C &gt; 0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOCK 2: Kedudukan -->
+    <div class="formula-section">
+      <div class="formula-section-header">
+        <i class="fa-solid fa-location-dot icon"></i>
+        <h3>Kedudukan Titik dan Garis terhadap Lingkaran</h3>
+      </div>
+      <div class="formula-section-body">
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Kedudukan</th>
+                <th>Syarat</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Titik di dalam lingkaran</strong></td>
+                <td class="td-formula">(x&sub;1;&minus;a)&sup2; + (y&sub;1;&minus;b)&sup2; &lt; r&sup2;</td>
+                <td>Jarak titik ke pusat &lt; r</td>
+              </tr>
+              <tr>
+                <td><strong>Titik pada lingkaran</strong></td>
+                <td class="td-formula">(x&sub;1;&minus;a)&sup2; + (y&sub;1;&minus;b)&sup2; = r&sup2;</td>
+                <td>Jarak titik ke pusat = r</td>
+              </tr>
+              <tr>
+                <td><strong>Titik di luar lingkaran</strong></td>
+                <td class="td-formula">(x&sub;1;&minus;a)&sup2; + (y&sub;1;&minus;b)&sup2; &gt; r&sup2;</td>
+                <td>Jarak titik ke pusat &gt; r</td>
+              </tr>
+              <tr>
+                <td><strong>Garis memotong lingkaran</strong></td>
+                <td class="td-formula">D &gt; 0</td>
+                <td>2 titik potong</td>
+              </tr>
+              <tr>
+                <td><strong>Garis menyinggung lingkaran</strong></td>
+                <td class="td-formula">D = 0</td>
+                <td>1 titik singgung</td>
+              </tr>
+              <tr>
+                <td><strong>Garis tidak memotong</strong></td>
+                <td class="td-formula">D &lt; 0</td>
+                <td>Tidak ada titik potong</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="formula-note" style="margin-top:1rem">
+          <strong>Diskriminan (D)</strong> diperoleh dengan mensubstitusi persamaan garis ke persamaan lingkaran, kemudian menghitung D = b&sup2; &minus; 4ac dari persamaan kuadrat yang terbentuk.
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOCK 3: Garis Singgung -->
+    <div class="formula-section">
+      <div class="formula-section-header">
+        <i class="fa-solid fa-tangent icon"></i>
+        <h3>Persamaan Garis Singgung Lingkaran</h3>
+      </div>
+      <div class="formula-section-body">
+        <div class="formula-grid">
+          <div class="formula-card">
+            <div class="fc-label">Singgung di titik P(x&sub;1;, y&sub;1;) — Pusat O(0,0)</div>
+            <div class="fc-formula">x&middot;x&sub;1; + y&middot;y&sub;1; = r&sup2;</div>
+            <div class="fc-desc">Titik singgung pada lingkaran</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Singgung di titik P(x&sub;1;, y&sub;1;) — Pusat O(a,b)</div>
+            <div class="fc-formula">(x&minus;a)(x&sub;1;&minus;a) + (y&minus;b)(y&sub;1;&minus;b) = r&sup2;</div>
+            <div class="fc-desc">Titik singgung pada lingkaran bergeser</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Gradien m — Pusat O(0,0)</div>
+            <div class="fc-formula">y = mx &plusmn; r&radic;(1+m&sup2;)</div>
+            <div class="fc-desc">Garis singgung bergradien m</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Gradien m — Pusat O(a,b)</div>
+            <div class="fc-formula">y&minus;b = m(x&minus;a) &plusmn; r&radic;(1+m&sup2;)</div>
+            <div class="fc-desc">Garis singgung bergradien m, pusat bergeser</div>
+          </div>
+        </div>
+
+        <div class="formula-note" style="margin-top:1rem">
+          <strong>Catatan penting:</strong> Garis singgung selalu tegak lurus terhadap jari-jari yang melalui titik singgung. Jika gradien jari-jari adalah m&sub;r;, maka gradien garis singgung adalah m&sub;s; = &minus;1/m&sub;r;.
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOCK 4: Keliling & Luas -->
+    <div class="formula-section">
+      <div class="formula-section-header">
+        <i class="fa-solid fa-calculator icon"></i>
+        <h3>Keliling, Luas, dan Busur</h3>
+      </div>
+      <div class="formula-section-body">
+        <div class="formula-grid">
+          <div class="formula-card">
+            <div class="fc-label">Keliling Lingkaran</div>
+            <div class="fc-formula">K = 2&pi;r = &pi;d</div>
+            <div class="fc-desc">Panjang lintasan sekeliling lingkaran</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Luas Lingkaran</div>
+            <div class="fc-formula">L = &pi;r&sup2;</div>
+            <div class="fc-desc">Luas daerah yang dibatasi lingkaran</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Panjang Busur</div>
+            <div class="fc-formula">s = (&alpha;/360&deg;) &times; 2&pi;r</div>
+            <div class="fc-desc">&alpha; = sudut pusat dalam derajat</div>
+          </div>
+          <div class="formula-card">
+            <div class="fc-label">Luas Juring</div>
+            <div class="fc-formula">L = (&alpha;/360&deg;) &times; &pi;r&sup2;</div>
+            <div class="fc-desc">&alpha; = sudut pusat dalam derajat</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTOH SOAL -->
+<section id="contoh" style="background:var(--gray-1)">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 4</div>
+    <h2 class="section-title">Contoh Soal dan Pembahasan</h2>
+    <div class="divider"></div>
+    <p class="section-lead">Contoh soal berikut disajikan dengan pembahasan langkah demi langkah agar mudah dipahami.</p>
+
+    <!-- SOAL 1 -->
+    <div class="example-card">
+      <div class="example-header">
+        <div>
+          <div class="example-num">Contoh Soal 1</div>
+          <div class="example-topic">Persamaan Lingkaran — Bentuk Standar</div>
+        </div>
+      </div>
+      <div class="example-body">
+        <div class="example-question">
+          <div class="q-label">Soal</div>
+          <p>Tentukan persamaan lingkaran yang berpusat di titik A(3, &minus;2) dan melalui titik B(7, 1).</p>
+        </div>
+
+        <div class="steps-label">Langkah Penyelesaian</div>
+        <ul class="steps-list">
+          <li class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-text">Pusat lingkaran adalah <em>A(a, b) = (3, &minus;2)</em>. Karena lingkaran melalui titik <em>B(7, 1)</em>, kita hitung jari-jarinya terlebih dahulu menggunakan rumus jarak.</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-text">Hitung panjang jari-jari r = |AB|:</div>
+              <div class="step-math">r = &radic;((7&minus;3)&sup2; + (1&minus;(&minus;2))&sup2;) = &radic;(4&sup2; + 3&sup2;) = &radic;(16 + 9) = &radic;25 = 5</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-text">Substitusikan pusat <em>(a, b) = (3, &minus;2)</em> dan <em>r = 5</em> ke dalam bentuk standar:</div>
+              <div class="step-math">(x &minus; a)&sup2; + (y &minus; b)&sup2; = r&sup2;</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <div class="step-text">Hasil substitusi:</div>
+              <div class="step-math">(x &minus; 3)&sup2; + (y + 2)&sup2; = 25</div>
+            </div>
+          </li>
+        </ul>
+        <div class="answer-box">
+          <i class="fa-solid fa-check-circle ans-icon"></i>
+          <div class="ans-text">Persamaan lingkaran: (x &minus; 3)&sup2; + (y + 2)&sup2; = 25</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOAL 2 -->
+    <div class="example-card">
+      <div class="example-header">
+        <div>
+          <div class="example-num">Contoh Soal 2</div>
+          <div class="example-topic">Bentuk Umum — Mencari Pusat dan Jari-jari</div>
+        </div>
+      </div>
+      <div class="example-body">
+        <div class="example-question">
+          <div class="q-label">Soal</div>
+          <p>Diketahui persamaan lingkaran x&sup2; + y&sup2; &minus; 6x + 4y &minus; 12 = 0. Tentukan pusat dan jari-jari lingkaran tersebut.</p>
+        </div>
+
+        <div class="steps-label">Langkah Penyelesaian</div>
+        <ul class="steps-list">
+          <li class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-text">Identifikasi nilai A, B, dan C dari persamaan umum x&sup2; + y&sup2; + Ax + By + C = 0.</div>
+              <div class="step-math">A = &minus;6, &nbsp; B = 4, &nbsp; C = &minus;12</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-text">Hitung koordinat pusat lingkaran:</div>
+              <div class="step-math">a = &minus;A/2 = &minus;(&minus;6)/2 = 3 &nbsp;&nbsp;&nbsp; b = &minus;B/2 = &minus;4/2 = &minus;2</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-text">Hitung jari-jari menggunakan rumus:</div>
+              <div class="step-math">r = &radic;(A&sup2;/4 + B&sup2;/4 &minus; C) = &radic;(36/4 + 16/4 &minus; (&minus;12)) = &radic;(9 + 4 + 12) = &radic;25 = 5</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <div class="step-text">Verifikasi dengan melengkapi kuadrat sempurna:</div>
+              <div class="step-math">(x&sup2; &minus; 6x + 9) + (y&sup2; + 4y + 4) = 12 + 9 + 4 = 25</div>
+              <div class="step-math" style="margin-top:0.5rem">(x &minus; 3)&sup2; + (y + 2)&sup2; = 25</div>
+            </div>
+          </li>
+        </ul>
+        <div class="answer-box">
+          <i class="fa-solid fa-check-circle ans-icon"></i>
+          <div class="ans-text">Pusat: O(3, &minus;2) &nbsp;&bull;&nbsp; Jari-jari: r = 5</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOAL 3 -->
+    <div class="example-card">
+      <div class="example-header">
+        <div>
+          <div class="example-num">Contoh Soal 3</div>
+          <div class="example-topic">Garis Singgung di Titik pada Lingkaran</div>
+        </div>
+      </div>
+      <div class="example-body">
+        <div class="example-question">
+          <div class="q-label">Soal</div>
+          <p>Tentukan persamaan garis singgung lingkaran x&sup2; + y&sup2; = 25 di titik P(3, 4).</p>
+        </div>
+        <div class="steps-label">Langkah Penyelesaian</div>
+        <ul class="steps-list">
+          <li class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-text">Verifikasi bahwa P(3, 4) terletak pada lingkaran:</div>
+              <div class="step-math">3&sup2; + 4&sup2; = 9 + 16 = 25 = r&sup2; &nbsp;&checkmark;</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-text">Gunakan rumus garis singgung di titik (x&sub;1;, y&sub;1;) pada lingkaran x&sup2; + y&sup2; = r&sup2;, yaitu x&middot;x&sub;1; + y&middot;y&sub;1; = r&sup2;.</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-text">Substitusikan x&sub;1; = 3, y&sub;1; = 4, r&sup2; = 25:</div>
+              <div class="step-math">x &times; 3 + y &times; 4 = 25</div>
+              <div class="step-math" style="margin-top:0.5rem">3x + 4y = 25</div>
+            </div>
+          </li>
+        </ul>
+        <div class="answer-box">
+          <i class="fa-solid fa-check-circle ans-icon"></i>
+          <div class="ans-text">Persamaan garis singgung: 3x + 4y = 25</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOAL 4 -->
+    <div class="example-card">
+      <div class="example-header">
+        <div>
+          <div class="example-num">Contoh Soal 4</div>
+          <div class="example-topic">Kedudukan Titik terhadap Lingkaran</div>
+        </div>
+      </div>
+      <div class="example-body">
+        <div class="example-question">
+          <div class="q-label">Soal</div>
+          <p>Tentukan kedudukan titik-titik berikut terhadap lingkaran (x &minus; 1)&sup2; + (y + 3)&sup2; = 16: titik A(5, &minus;3), titik B(1, 1), dan titik C(3, 0).</p>
+        </div>
+        <div class="steps-label">Langkah Penyelesaian</div>
+        <ul class="steps-list">
+          <li class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <div class="step-text">Pusat O(1, &minus;3) dan r&sup2; = 16. Hitung nilai (x&sub;i;&minus;1)&sup2; + (y&sub;i;+3)&sup2; untuk setiap titik, lalu bandingkan dengan r&sup2; = 16.</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <div class="step-text">Untuk A(5, &minus;3):</div>
+              <div class="step-math">(5&minus;1)&sup2; + (&minus;3+3)&sup2; = 16 + 0 = 16 = r&sup2; &rarr; A terletak <strong>pada lingkaran</strong></div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <div class="step-text">Untuk B(1, 1):</div>
+              <div class="step-math">(1&minus;1)&sup2; + (1+3)&sup2; = 0 + 16 = 16 = r&sup2; &rarr; B terletak <strong>pada lingkaran</strong></div>
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <div class="step-text">Untuk C(3, 0):</div>
+              <div class="step-math">(3&minus;1)&sup2; + (0+3)&sup2; = 4 + 9 = 13 &lt; 16 &rarr; C terletak <strong>di dalam lingkaran</strong></div>
+            </div>
+          </li>
+        </ul>
+        <div class="answer-box">
+          <i class="fa-solid fa-check-circle ans-icon"></i>
+          <div class="ans-text">A dan B pada lingkaran; C di dalam lingkaran.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LATIHAN SOAL -->
+<section id="latihan">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 5</div>
+    <h2 class="section-title">Latihan Soal</h2>
+    <div class="divider"></div>
+    <p class="section-lead">Uji pemahaman Anda dengan soal-soal latihan berikut. Klik tombol "Lihat Jawaban" untuk memeriksa hasil pekerjaan Anda.</p>
+
+    <div class="exercise-grid">
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">1</div>
+          <span>Persamaan Lingkaran</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Tentukan persamaan lingkaran yang berpusat di O(0, 0) dan melalui titik P(&minus;5, 12).</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>r = &radic;((&minus;5)&sup2; + 12&sup2;) = &radic;(25 + 144) = &radic;169 = 13</p>
+            <p style="margin-top:0.4rem">Persamaan: <strong>x&sup2; + y&sup2; = 169</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">2</div>
+          <span>Bentuk Standar ke Bentuk Umum</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Ubahlah persamaan (x + 4)&sup2; + (y &minus; 1)&sup2; = 9 ke dalam bentuk umum.</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>Ekspansi: x&sup2;+8x+16 + y&sup2;&minus;2y+1 = 9</p>
+            <p style="margin-top:0.4rem">Bentuk umum: <strong>x&sup2; + y&sup2; + 8x &minus; 2y + 8 = 0</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">3</div>
+          <span>Pusat dan Jari-jari</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Tentukan pusat dan jari-jari lingkaran x&sup2; + y&sup2; + 8x &minus; 6y &minus; 11 = 0.</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>A = 8, B = &minus;6, C = &minus;11</p>
+            <p>Pusat: (&minus;4, 3)</p>
+            <p>r = &radic;(16 + 9 + 11) = &radic;36 = <strong>6</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">4</div>
+          <span>Garis Singgung</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Tentukan persamaan garis singgung lingkaran x&sup2; + y&sup2; = 100 di titik T(&minus;6, 8).</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>Cek: (&minus;6)&sup2; + 8&sup2; = 36 + 64 = 100 &checkmark;</p>
+            <p>Gunakan rumus: x &times; (&minus;6) + y &times; 8 = 100</p>
+            <p style="margin-top:0.4rem">Jawaban: <strong>&minus;6x + 8y = 100</strong> atau <strong>3x &minus; 4y + 50 = 0</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">5</div>
+          <span>Garis Singgung Bergradien</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Tentukan persamaan garis singgung lingkaran x&sup2; + y&sup2; = 13 yang memiliki gradien 2/3.</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>m = 2/3, r = &radic;13</p>
+            <p>y = (2/3)x &plusmn; &radic;13 &times; &radic;(1 + 4/9)</p>
+            <p>= (2/3)x &plusmn; &radic;13 &times; &radic;(13/9) = (2/3)x &plusmn; 13/3</p>
+            <p style="margin-top:0.4rem">Jawaban: <strong>y = (2/3)x + 13/3</strong> atau <strong>y = (2/3)x &minus; 13/3</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise-card">
+        <div class="exercise-card-head">
+          <div class="ex-num-badge">6</div>
+          <span>Kedudukan Garis</span>
+        </div>
+        <div class="exercise-card-body">
+          <div class="ex-question">Tentukan kedudukan garis y = x + 1 terhadap lingkaran x&sup2; + y&sup2; = 8.</div>
+          <button class="toggle-answer-btn" onclick="toggleAnswer(this)">
+            <i class="fa-solid fa-eye" style="font-size:0.8rem"></i> Lihat Jawaban
+          </button>
+          <div class="answer-reveal">
+            <p>Substitusi y = x + 1 ke persamaan lingkaran:</p>
+            <p>x&sup2; + (x+1)&sup2; = 8 &rarr; 2x&sup2; + 2x &minus; 7 = 0</p>
+            <p>D = 4 + 56 = 60 &gt; 0</p>
+            <p style="margin-top:0.4rem">D &gt; 0, maka garis <strong>memotong</strong> lingkaran di 2 titik.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RINGKASAN -->
+<section id="ringkasan" style="background:var(--gray-1)">
+  <div class="page-wrapper">
+    <div class="section-label">Bagian 6</div>
+    <h2 class="section-title">Ringkasan Materi</h2>
+    <div class="divider"></div>
+
+    <div class="summary-section">
+      <div class="summary-header">
+        <h3>Poin-poin Utama Materi Lingkaran Kelas XI</h3>
+        <p>Rangkuman konsep dan rumus yang perlu dikuasai</p>
+      </div>
+      <div class="summary-grid">
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Lingkaran adalah himpunan titik-titik yang berjarak sama (r) terhadap pusat O(a, b).</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Bentuk standar: (x&minus;a)&sup2; + (y&minus;b)&sup2; = r&sup2; adalah representasi paling langsung dari definisi lingkaran.</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Bentuk umum x&sup2;+y&sup2;+Ax+By+C = 0 memiliki pusat (&minus;A/2, &minus;B/2) dan jari-jari r = &radic;(A&sup2;/4+B&sup2;/4&minus;C).</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Kedudukan titik ditentukan dengan menghitung jaraknya ke pusat dan membandingkannya dengan r.</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Kedudukan garis terhadap lingkaran ditentukan dari nilai diskriminan D setelah substitusi ke persamaan lingkaran.</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Garis singgung di titik P(x&sub;1;,y&sub;1;) pada lingkaran pusat O(0,0): x&middot;x&sub;1; + y&middot;y&sub;1; = r&sup2;.</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Garis singgung bergradien m: y = mx &plusmn; r&radic;(1+m&sup2;) untuk lingkaran berpusat di O(0,0).</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Garis singgung selalu tegak lurus terhadap jari-jari yang melalui titik singgung (sifat fundamental).</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Konversi bentuk umum ke standar dilakukan dengan metode melengkapi kuadrat sempurna (completing the square).</div>
+        </div>
+        <div class="summary-item">
+          <div class="summary-dot"></div>
+          <div class="summary-text">Panjang busur s = (&alpha;/360) &times; 2&pi;r dan luas juring L = (&alpha;/360) &times; &pi;r&sup2; dengan &alpha; sudut pusat.</div>
+        </div>
+      </div>
+      <div class="summary-formula-strip">
+        <div class="sfs-item">x&sup2;+y&sup2; = r&sup2;</div>
+        <div class="sfs-item">(x&minus;a)&sup2;+(y&minus;b)&sup2; = r&sup2;</div>
+        <div class="sfs-item">x&middot;x&sub;1;+y&middot;y&sub;1; = r&sup2;</div>
+        <div class="sfs-item">y = mx &plusmn; r&radic;(1+m&sup2;)</div>
+        <div class="sfs-item">K = 2&pi;r</div>
+        <div class="sfs-item">L = &pi;r&sup2;</div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <i class="fa-solid fa-lightbulb ib-icon"></i>
+      <p><strong>Tips belajar:</strong> Kuasai terlebih dahulu konversi antara bentuk standar dan bentuk umum menggunakan metode melengkapi kuadrat sempurna. Kemampuan ini menjadi fondasi untuk menyelesaikan hampir semua soal lingkaran. Latihlah secara konsisten dengan variasi soal yang beragam.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Lingkaran — Matematika Kelas XI</div>
+  <div class="footer-meta">
+    <span><i class="fa-solid fa-book"></i> Materi Lingkaran</span>
+    <span><i class="fa-solid fa-school"></i> Kelas XI</span>
+    <span><i class="fa-solid fa-calculator"></i> Matematika Peminatan</span>
+  </div>
+  <div class="footer-line"></div>
+  <p>Website Edukasi Tugas Akhir Matematika &bull; Dibuat dengan HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

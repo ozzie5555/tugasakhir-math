@@ -1,6 +1,6 @@
 # Lingkaran - Materi Pembelajaran Matematika Kelas XI
 
-Panduan pembelajaran interaktif dan komprehensif tentang konsep lingkaran untuk siswa Kelas XI SMA.
+Panduan pembelajaran interaktif dan komprehensif tentang konsep lingkaran untuk siswa Kelas XI SMK.
 
 ---
 
@@ -8,7 +8,7 @@ Panduan pembelajaran interaktif dan komprehensif tentang konsep lingkaran untuk 
 
 **Penulis:** Krisna Mandala Putra  
 **Kelas:** XI SIJA 2  
-**Sekolah:** SMKN 8 Semarang
+**Sekolah:** SMKN 7 Semarang
 
 ---
 
@@ -123,7 +123,7 @@ Menyorot tautan navigasi yang aktif berdasarkan posisi scroll.
 
 ## [!] Lisensi
 
-Proyek ini dibuat untuk keperluan pendidikan di SMKN 8 Semarang.
+Proyek ini dibuat untuk keperluan pendidikan di SMKN 7 Semarang.
 
 ---
 
